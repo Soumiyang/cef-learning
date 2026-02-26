@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <meta charset="UTF-8">
+    <form method="post">
+  <fieldset>
+    <legend>Information personnelles</legend>
+    <label><input type="radio" name="radio" />Mlle</label>
+    <label><input type="radio" name="radio" />Mme</label>
+    <label><input type="radio" name="radio" />M.</label>
+
+ <form action="" method="get" class="form-example">
+  <div class="form-example">
+    <label for="prenom">Prénom</label>
+    <input type="text" name="prénom" id="Prénom" required />
+  </div>
+  <div class="form-example">
+    <label for="Nom">Nom* </label>
+    <input type="Nom" name="Nom" id="Nom" required />
+  </div>
+  <div class="form-example">
+    <label for="email">Email* </label>
+    <input type="email" name="email" id="email" required />
+  </div>
+
+  </label>
+ 
+</fieldset>
+</form>
+
+<fieldset>
+    <legend >Votre message</legend>
+ <form>
+    <label>Destinataire</label>
+  <select name="Destinataire">
+  
+  <option value ="Général">Général</option>
+  <option value="Comptabilité">Comptabilité</option>
+  <option value="SAV">SAV</option>
+  <option value="Service client">Service Client</option>
+  
+</select>
+
+<label for="Sujet">Sujet*</label>
+<input type="Sujet" name="Sujet" id="Sujet" required />
+<label for="text">Message</label>
+<input id="text" name="text" type="text">
+<label for="file">Ajouter une pièce jointe</label>
+<input type="file" id="file" name="file" accept=".pdf,.doc,.docx,.jog,.png">
+</datalist>
+</form>
+</fieldset>
+<fieldset>
+  <legend>Options</legend>
+   <div>
+    <input type="checkbox" id="Message" name="Message" checked />
+    <label for="message">Recevoir une copie du message</label>
+  </div>
+
+  <div>
+    <input type="checkbox" id="Offre" name="Offre" />
+    <label for="Offre">Recevoir nos offres</label>
+  </div>
+  <div>
+    <p>Etre contacté par un conseiller</p>
+    <label><input type="radio" name="radio" />Non</label>
+    <label><input type="radio" name="radio" />Par téléphone</label>
+    <label><input type="radio" name="radio" checked/>Par Email</label>
+  </div>
+</fieldset>
+<p>*:champs obligatoire</p>
+<div>
+<input type="button" value="valider">
+<input type="button" value="effacer">
+</div>
+<a href="index.html">Retour à la page d'accueil</a>
+
+
+
+</html>
